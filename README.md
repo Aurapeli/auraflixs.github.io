@@ -9,4 +9,4 @@ perfil.js (links para imágenes de foto de Perfil)
 
 auraflixs.github.io
 
-https://www.mediafire.com/file/576r5nj7puu8h5t/Xuper+Mod+v5.1.5+para+TV+-+androforever.com.apk.apk/file
+https://www.mediafire.com/file/dzw9trvnybbbly1/Xuper+Mod+v5.1.7+para+TV+-+androforever.com.apk/file
